@@ -4,7 +4,9 @@ JoaquinCamino12 - Camino Alonso Joaquin Nicolas - [joaquincamino09@gmail.com](ma
 
 IamPurpleBoy - Martin Nicolás Emanuel - [nicolas.emanuel.martin@gmail.com](mailto:nicolas.emanuel.martin@gmail.com) [Backend]
 
-Nico2384 - Figueroa Damián Nicolás - [conichan139@gmail.com](mailto:conichan139@gmail.com) [Backend]
+Nico2384 - Figueroa Damián Nicolás - damiannicolasfigueroa2024@gmail.com [Backend]
+
+19021976maria - Coronel Maria - coronelsuarezmaria@gmail.com [Backend]
 
 waltercamino - Camino Walter Daniel - [waltercamino@hotmail.com](mailto:waltercamino@hotmail.com) [Frontend]
 
@@ -16,4 +18,3 @@ AntonellaAc - Acosta Gómez Antonella - [antonellacosta_93@hotmail.com](mailto:a
 
 sinistri - Balestri Sebastian - [balestri@gmail.com](mailto:balestri@gmail.com) [Frontend]
 
-19021976maria - Coronel Maria - coronelsuarezmaria@gmail.com []
