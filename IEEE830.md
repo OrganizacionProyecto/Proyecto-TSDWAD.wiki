@@ -4,23 +4,24 @@ Versión 1.0
 Fecha: 16/09/2023
 
 Equipo de Desarrollo
+
 JoaquinCamino12 - Camino Alonso Joaquin Nicolas - [joaquincamino09@gmail.com](mailto:joaquincamino09@gmail.com) [Backend] [Scrum Master]
 
-Figueroa Damián Nicolás - [conichan139@gmail.com](mailto:conichan139@gmail.com) [Backend]
+IamPurpleBoy - Martin Nicolás Emanuel - [nicolas.emanuel.martin@gmail.com](mailto:nicolas.emanuel.martin@gmail.com) [Backend]
 
-Camino Walter Daniel - [waltercamino@hotmail.com](mailto:waltercamino@hotmail.com) [Frontend]
+Nico2384 - Figueroa Damián Nicolás - [damiannicolasfigueroa2024@gmail.com](mailto:damiannicolasfigueroa2024@gmail.com) [Backend]
 
-Cecilia Edith Cogot - [ceciliacogot@gmail.com](mailto:ceciliacogot@gmail.com) [Frontend]
+19021976maria - Coronel Maria - [coronelsuarezmaria@gmail.com](mailto:coronelsuarezmaria@gmail.com) [Backend]
 
-Nicolás Emanuel Martin - [nicolas.emanuel.martin@gmail.com](mailto:nicolas.emanuel.martin@gmail.com) [Backend]
+waltercamino - Camino Walter Daniel - [waltercamino@hotmail.com](mailto:waltercamino@hotmail.com) [Frontend]
 
-Andres Della Porta - [andresdellaporta@outlook.com](mailto:andresdellaporta@outlook.com) [Backend]
+CeCogot - Cogot Cecilia Edith - [ceciliacogot@gmail.com](mailto:ceciliacogot@gmail.com) [Frontend]
 
-Gabriel Ignacio Bonzon - [nachobonzon1@gmail.com](mailto:nachobonzon1@gmail.com) [Frontend]
+xNachooox2442 - Bonzon Gabriel Ignacio - [nachobonzon1@gmail.com](mailto:nachobonzon1@gmail.com) [Frontend]
 
-Antonella Acosta Gómez - [antonellacosta_93@hotmail.com](mailto:antonellacosta_93@hotmail.com) [Frontend]
+AntonellaAc - Acosta Gómez Antonella - [antonellacosta_93@hotmail.com](mailto:antonellacosta_93@hotmail.com) [Frontend]
 
-Sebastian Balestri - [balestri@gmail.com](mailto:balestri@gmail.com) [Frontend]
+sinistri - Balestri Sebastian - [balestri@gmail.com](mailto:balestri@gmail.com) [Frontend]
 
 Tabla de Contenido
 Introducción 1.1 Propósito 1.2 Ambito del Sistema 1.3 Definiciones, Acrónimos y Abreviaturas 1.4 Referencias 1.5 Visión General
