@@ -119,39 +119,4 @@ Estan habilitado al ingreso y navegacion en la pagina web a cualquier usuario au
 3.6 Otros Requisitos
 N/A
 
-imagen
-
-Pages 4
-Find a page…
-[Home](https://github.com/OrganizacionProyecto/Proyecto/wiki)
-[Ceremonias Scrum](https://github.com/OrganizacionProyecto/Proyecto/wiki/Ceremonias-Scrum)
-[Historias de Usuario](https://github.com/OrganizacionProyecto/Proyecto/wiki/Historias-de-Usuario)
-[IEEE830](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830)
-[Documento de Especificación de Requisitos de Software](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#documento-de-especificaci%C3%B3n-de-requisitos-de-software)
-[Proyecto "Aymara"](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#proyecto-aymara)
-[Versión 1.0](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#versi%C3%B3n-10)
-[Equipo de Desarrollo](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#equipo-de-desarrollo)
-[Tabla de Contenido](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#tabla-de-contenido)
-[1.1 Propósito](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#11-prop%C3%B3sito)
-[1.2 Ambito del Sistema.](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#12-ambito-del-sistema)
-[1.3 Definiciones, Acrónimos y Abreviaturas](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#13-definiciones-acr%C3%B3nimos-y-abreviaturas)
-[1.4 Referencias](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#14-referencias)
-[1.5 Visión General](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#15-visi%C3%B3n-general)
-[2.1 Perspectiva del Producto](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#21-perspectiva-del-producto)
-[2.2 Funciones del Producto](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#22-funciones-del-producto)
-[2.3 Características de los Usuarios](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#23-caracter%C3%ADsticas-de-los-usuarios)
-[2.4 Restricciones](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#24-restricciones)
-[2.5 Suposiciones y Dependencias](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#25-suposiciones-y-dependencias)
-[2.6 Requisitos Futuros](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#26-requisitos-futuros)
-[3.1 Interfaces Externas](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#31-interfaces-externas)
-[3.2 Funcionales](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#32-funcionales)
-[3.2.1 Registro de Usuarios](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#321-registro-de-usuarios)
-[3.2.2 Búsqueda y Visualización de Productos](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#322-b%C3%BAsqueda-y-visualizaci%C3%B3n-de-productos)
-[3.2.3 Agregar Productos al Carrito](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#323-agregar-productos-al-carrito)
-[3.2.4 Proceso de Compra](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#324-proceso-de-compra)
-[3.3 Rendimiento del Sitio](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#33-rendimiento-del-sitio)
-[3.4 Restricciones de Diseño](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#34-restricciones-de-dise%C3%B1o)
-[3.5 Atributos del Sistema](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#35-atributos-del-sistema)
-[3.6 Otros Requisitos](https://github.com/OrganizacionProyecto/Proyecto/wiki/IEEE830#36-otros-requisitos)
-[ Add a custom sidebar](https://github.com/OrganizacionProyecto/Proyecto/wiki/_new?wiki%5Bname%5D=_Sidebar)
-Clone this wiki locally
+![image](https://github.com/OrganizacionProyecto/Proyecto-TSDWAD/assets/128099152/027bf27f-a12f-4f60-abe6-6cc2cc206f76)
