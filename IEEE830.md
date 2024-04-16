@@ -1,7 +1,7 @@
 Documento de Especificación de Requisitos de Software
 Proyecto "Aymara"
-Versión 1.0
-Fecha: 16/09/2023
+Versión 1.0.0
+Fecha: 16/04/2024
 
 Equipo de Desarrollo
 
