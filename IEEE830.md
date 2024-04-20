@@ -95,7 +95,7 @@ El nombre del proyecto es "Aymara" y abarca todo el desarrollo de la página web
 
 **2. Descripción General**
 
-2.1 Perspectiva del Producto
+2.1 Perspectiva d2.1el Producto
 La página web "Aymara" será un sitio de comercio electrónico independiente que permitirá a los usuarios explorar y comprar una variedad de productos naturales, como alimentos orgánicos, suplementos dietéticos y productos de cuidado personal. El sistema está compuesto por varias clases que interactúan para ofrecer esta funcionalidad y, luego de la unión del barckend con el frontend, será independiente de cualquier otro proyecto.
 
 2.2 Funciones del Producto
