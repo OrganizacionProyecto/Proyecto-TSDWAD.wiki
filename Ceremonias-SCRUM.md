@@ -6,6 +6,18 @@ Fecha de la Ceremonia: Antes del inicio del Sprint 0.
 Participantes: Equipo de Desarrollo (Frontend y Backend) y Scrum Master.
 
 ## Agenda:
+* Seleccionar los elementos prioritarios para el Sprint 0, que incluyen:
+   1. Definir los roles de los miembros del equipo Scrum (Scrum master y Developer team). Documentar en la Wiki del Proyecto.
+   2. Evaluar el contenido y distribución previa de la tienda para que se adecue al nuevo desarrollo de e-commerce / carrito de compras, analizando los 
+   requerimientos necesarios. 
+   3. Plantear Historias de Usuarios en base a los requerimientos del proyecto teniendo en cuenta una redacción y nomenclatura adecuada.
+   4. Definir la documentación del proyecto mediante el documento IEEE830. 
+   5. Crear un proyecto estilo Kanban en GitHub. 
+   6. Definir la estructura de páginas en la Wiki del repositorio en GitHub a fin de poder documentar: Nombre y apellido de los integrantes del equipo 
+   como así también los roles de cada quién, registro de ceremonias de scrum: planning, review y retrospective, documento IEEE830 del proyecto.
+* Establecer un plazo de entrega (fecha de cierre 26/04).
+* Discutir los objetivos y las expectativas para el Sprint 0.
+
 
 
 
@@ -42,19 +54,21 @@ Participantes: Equipo de Desarrollo (Frontend y Backend) y Scrum Master.
 
 ***
 
-
 # Sprint 0 Review (Revisión del Sprint):
 Objetivo: Mostrar el trabajo completado durante el Sprint 0 y obtener retroalimentación.
 
-Fecha de la Ceremonia: Al final de la semana del .
+Fecha de la Ceremonia: Al cierre del sprint 0 (26/04).
 
 Participantes: Equipo de Desarrollo (Frontend y Backend), Scrum Master.
 
 ## Agenda:
-
+* Demostrar y revisar que todos los participantes aportaron a la confección del sprint 0.
+* Mostrar el contenido de la wiki.
+* Revisar el kanban.
+* Revisar que el contenido y la distribución previa de la tienda se adecue al nuevo desarrollo de e-commerce/carrito de compras y los requerimiento necesarios queden debidamente estipulados.
+* Obtener comentarios de los participantes sobre el trabajo realizado.
 
 ***
-
 
 # Sprint 0 Retrospective (Retrospectiva del Sprint):
 Objetivo: Reflexionar sobre el Sprint 0 y buscar mejoras en el proceso.
@@ -64,7 +78,10 @@ Fecha de la Ceremonia: Después de la revisión del Sprint 0.
 Participantes: Equipo de Desarrollo (Frontend y Backend) y Scrum Master.
 
 ## Agenda:
-
+* Identificar lo que funcionó bien durante el Sprint 0 y la colaboración.
+* Identificar áreas de mejora.
+* Definir acciones específicas para abordar las áreas de mejora en futuros proyectos o Sprints.
+* Reflexionar sobre cómo pueden seguir aplicando los principios de Scrum en proyectos futuros.
 
 
 ***
