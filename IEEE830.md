@@ -1,27 +1,26 @@
-Documento de Especificación de Requisitos de Software
-**Proyecto "Aymara"**
-Versión 1.0.0
+## Documento de Especificación de Requisitos de Software
+##  Proyecto "Aymara" Versión 1.0.0
 Fecha: 16/04/2024
 
 ### **Equipo de Desarrollo**
 
-JoaquinCamino12 - Camino Alonso Joaquin Nicolas - [joaquincamino09@gmail.com](mailto:joaquincamino09@gmail.com) [Backend] [Scrum Master]
+* JoaquinCamino12 - Camino Alonso Joaquin Nicolas - [joaquincamino09@gmail.com](mailto:joaquincamino09@gmail.com) [Backend] [Scrum Master]
 
-IamPurpleBoy - Martin Nicolás Emanuel - [nicolas.emanuel.martin@gmail.com](mailto:nicolas.emanuel.martin@gmail.com) [Backend]
+* IamPurpleBoy - Martin Nicolás Emanuel - [nicolas.emanuel.martin@gmail.com](mailto:nicolas.emanuel.martin@gmail.com) [Backend]
 
-Nico2384 - Figueroa Damián Nicolás - [damiannicolasfigueroa2024@gmail.com](mailto:damiannicolasfigueroa2024@gmail.com) [Backend]
+* Nico2384 - Figueroa Damián Nicolás - [damiannicolasfigueroa2024@gmail.com](mailto:damiannicolasfigueroa2024@gmail.com) [Backend]
 
-19021976maria - Coronel Maria - [coronelsuarezmaria@gmail.com](mailto:coronelsuarezmaria@gmail.com) [Backend]
+* 19021976maria - Coronel Maria - [coronelsuarezmaria@gmail.com](mailto:coronelsuarezmaria@gmail.com) [Backend]
 
-waltercamino - Camino Walter Daniel - [waltercamino@hotmail.com](mailto:waltercamino@hotmail.com) [Frontend]
+* waltercamino - Camino Walter Daniel - [waltercamino@hotmail.com](mailto:waltercamino@hotmail.com) [Frontend]
 
-CeCogot - Cogot Cecilia Edith - [ceciliacogot@gmail.com](mailto:ceciliacogot@gmail.com) [Frontend]
+* CeCogot - Cogot Cecilia Edith - [ceciliacogot@gmail.com](mailto:ceciliacogot@gmail.com) [Frontend]
 
-xNachooox2442 - Bonzon Gabriel Ignacio - [nachobonzon1@gmail.com](mailto:nachobonzon1@gmail.com) [Frontend]
+* xNachooox2442 - Bonzon Gabriel Ignacio - [nachobonzon1@gmail.com](mailto:nachobonzon1@gmail.com) [Frontend]
 
-AntonellaAc - Acosta Gómez Antonella - [antonellacosta_93@hotmail.com](mailto:antonellacosta_93@hotmail.com) [Frontend]
+* AntonellaAc - Acosta Gómez Antonella - [antonellacosta_93@hotmail.com](mailto:antonellacosta_93@hotmail.com) [Frontend]
 
-sinistri - Balestri Sebastian - [balestri@gmail.com](mailto:balestri@gmail.com) [Frontend]
+* sinistri - Balestri Sebastian - [balestri@gmail.com](mailto:balestri@gmail.com) [Frontend]
 
 **ÍNDICE**
 ***
