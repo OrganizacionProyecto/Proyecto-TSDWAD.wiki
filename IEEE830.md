@@ -23,7 +23,10 @@ AntonellaAc - Acosta Gómez Antonella - [antonellacosta_93@hotmail.com](mailto:a
 
 sinistri - Balestri Sebastian - [balestri@gmail.com](mailto:balestri@gmail.com) [Frontend]
 
-# # ****Indice****
+**ÍNDICE**
+***
+
+
 
 Introducción 1.1 Propósito 1.2 Ambito del Sistema 1.3 Definiciones, Acrónimos y Abreviaturas 1.4 Referencias 1.5 Visión General
 
@@ -122,3 +125,5 @@ Estan habilitado al ingreso y navegacion en la pagina web a cualquier usuario au
 N/A
 
 ![image](https://github.com/OrganizacionProyecto/Proyecto-TSDWAD/assets/128099152/027bf27f-a12f-4f60-abe6-6cc2cc206f76)
+
+***
