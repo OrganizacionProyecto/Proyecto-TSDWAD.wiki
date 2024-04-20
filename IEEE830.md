@@ -26,35 +26,74 @@ Fecha: 16/04/2024
 ***
 
 
-**Introducción:**
- 1.1 Propósito 1.2 Ambito del Sistema 1.3 Definiciones, Acrónimos y Abreviaturas 1.4 Referencias 1.5 Visión General
+**1. Introducción:**
 
-Descripción General 2.1 Perspectiva del Producto 2.2 Funciones del Producto 2.3 Características de los Usuarios 2.4 Restricciones 2.5 Suposiciones y Dependencias 2.6 Requisitos Futuros
+1.1 Propósito 
 
-Requisitos Específicos 3.1 Interfaces Externas 3.2 Funcionales
-
-3.2.1 Registro de Usuarios
-3.2.2 Búsqueda y Visualización de Productos
-3.2.3 Agregar Productos al Carrito
-3.2.4 Proceso de Compra 3.3 Requisitos de Rendimiento del Sitio 3.4 Restricciones de Diseño 3.5 Atributos del Sistema 3.6 Otros Requisitos
-1. Introducción Este documento describe los requisitos iniciales para el desarrollo de la página web "Aymara", una tienda en línea que se especializa en la venta de productos naturales destinados al consumo. El objetivo de este primer sprint es establecer las funcionalidades básicas necesarias para el funcionamiento del sitio.
-
-1.1 Propósito
-El objetivo principal de este documento es proporcionar una descripción completa y detallada del proyecto, dirigida a inspección por parte de profesores del ISPC, advirtiendo que el presente proyecto se trata de una tienda en línea especializada en la venta de productos naturales destinados al consumo. Contamos con un diseño integrado por clases que conectan tanto al administrador como al usuario con la base de datos para distintas finalidades ya sea de quien acceda. Entonces, el proyecto tiene como finalidad ofrecer a clientes, mediante una web, una plataforma intuitiva y segura para adquirir una amplia variedad de productos naturales, como alimentos orgánicos, suplementos dietéticos, productos de cuidado personal y más; y al administrador la seguridad en la recolección de datos.
-
-1.2 Ambito del Sistema.
-El nombre del proyecto es "Aymara" y abarca todo el desarrollo de la página web de comercio electrónico, desde su diseño y programación hasta la implementación y puesta en marcha. Los usuarios podrán registrarse en la plataforma, explorar el catálogo de productos, realizar compras agregando productos al carrito y marcando productos como favoritos para futuras compras. El sistema también permitirá a los administradores gestionar el catálogo de productos y los pedidos de los clientes. No es una plataforma de intercambio de bienes, servicios y productos, y tampoco es una plataforma para la oferta de usuarios, ni subastas. La pagina web representará beneficios para su administrador en cuanto a la venta que realice y para el usuario el beneficio estará en la facilitación del producto con todas las comodidades que el comprar online conlleva. Se espera primordialmente lograr conectar en este primer sprint el backend con el frontend, enlazados conjuntamente con la base de datos, y llevarlos a su funcionalidad.
+1.2 Ambito del Sistema
 
 1.3 Definiciones, Acrónimos y Abreviaturas
+
+1.4 Referencias 1.5 Visión General
+
+**2. Descripción General**
+
+2.1 Perspectiva del Producto
+
+2.2 Funciones del Producto
+
+2.3 Características de los Usuarios 
+
+2.4 Restricciones 
+
+2.5 Suposiciones y Dependencias 
+
+2.6 Requisitos Futuros
+
+**3. Requisitos Específicos** 
+
+3.1 Interfaces Externas
+ 
+3.2 Funcionales
+
+3.2.1 Registro de Usuarios
+
+3.2.2 Búsqueda y Visualización de Productos
+
+3.2.3 Agregar Productos al Carrito
+
+3.2.4 Proceso de Compra
+
+3.3 Requisitos de Rendimiento del Sitio  
+
+3.4 Restricciones de Diseño
+
+3.5 Atributos del Sistema 
+
+3.6 Otros Requisitos
+
+***
+
+**1. Introducción**
+
+ Este documento describe los requisitos iniciales para el desarrollo de la página web "Aymara", una tienda en línea que se especializa en la venta de productos naturales destinados al consumo. El objetivo de este primer sprint es establecer las funcionalidades básicas necesarias para el funcionamiento del sitio.
+
+**1.1 Propósito**
+El objetivo principal de este documento es proporcionar una descripción completa y detallada del proyecto, dirigida a inspección por parte de profesores del ISPC, advirtiendo que el presente proyecto se trata de una tienda en línea especializada en la venta de productos naturales destinados al consumo. Contamos con un diseño integrado por clases que conectan tanto al administrador como al usuario con la base de datos para distintas finalidades ya sea de quien acceda. Entonces, el proyecto tiene como finalidad ofrecer a clientes, mediante una web, una plataforma intuitiva y segura para adquirir una amplia variedad de productos naturales, como alimentos orgánicos, suplementos dietéticos, productos de cuidado personal y más; y al administrador la seguridad en la recolección de datos.
+
+**1.2 Ambito del Sistema**.
+El nombre del proyecto es "Aymara" y abarca todo el desarrollo de la página web de comercio electrónico, desde su diseño y programación hasta la implementación y puesta en marcha. Los usuarios podrán registrarse en la plataforma, explorar el catálogo de productos, realizar compras agregando productos al carrito y marcando productos como favoritos para futuras compras. El sistema también permitirá a los administradores gestionar el catálogo de productos y los pedidos de los clientes. No es una plataforma de intercambio de bienes, servicios y productos, y tampoco es una plataforma para la oferta de usuarios, ni subastas. La pagina web representará beneficios para su administrador en cuanto a la venta que realice y para el usuario el beneficio estará en la facilitación del producto con todas las comodidades que el comprar online conlleva. Se espera primordialmente lograr conectar en este primer sprint el backend con el frontend, enlazados conjuntamente con la base de datos, y llevarlos a su funcionalidad.
+
+**1.3 Definiciones, Acrónimos y Abreviaturas**
 ()
 
-1.4 Referencias
+**1.4 Referencias**
 ()
 
-1.5 Visión General
+**1.5 Visión General**
 ()
 
-2. Descripción General
+**2. Descripción General**
 
 2.1 Perspectiva del Producto
 La página web "Aymara" será un sitio de comercio electrónico independiente que permitirá a los usuarios explorar y comprar una variedad de productos naturales, como alimentos orgánicos, suplementos dietéticos y productos de cuidado personal. El sistema está compuesto por varias clases que interactúan para ofrecer esta funcionalidad y, luego de la unión del barckend con el frontend, será independiente de cualquier otro proyecto.
@@ -88,7 +127,7 @@ El producto final solo guarda relación de dependencia, para su acceso, con un p
 2.6 Requisitos Futuros
 No se prevé el compromiso de requisitos futuros.
 
-3. Requisitos Específicos
+**3. Requisitos Específicos**
 
 3.1 Interfaces Externas
 1 . Dispositivo electronico (PC, notebook, smartphone) 2 . Conexión a internet
