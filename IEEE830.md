@@ -1,5 +1,5 @@
 Documento de Especificación de Requisitos de Software
-Proyecto "Aymara"
+**Proyecto "Aymara"**
 Versión 1.0.0
 Fecha: 16/04/2024
 
@@ -27,8 +27,8 @@ sinistri - Balestri Sebastian - [balestri@gmail.com](mailto:balestri@gmail.com) 
 ***
 
 
-
-Introducción 1.1 Propósito 1.2 Ambito del Sistema 1.3 Definiciones, Acrónimos y Abreviaturas 1.4 Referencias 1.5 Visión General
+**Introducción:**
+ 1.1 Propósito 1.2 Ambito del Sistema 1.3 Definiciones, Acrónimos y Abreviaturas 1.4 Referencias 1.5 Visión General
 
 Descripción General 2.1 Perspectiva del Producto 2.2 Funciones del Producto 2.3 Características de los Usuarios 2.4 Restricciones 2.5 Suposiciones y Dependencias 2.6 Requisitos Futuros
 
