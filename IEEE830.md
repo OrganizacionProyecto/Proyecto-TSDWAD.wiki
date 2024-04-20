@@ -3,7 +3,7 @@ Proyecto "Aymara"
 Versión 1.0.0
 Fecha: 16/04/2024
 
-Equipo de Desarrollo
+### **Equipo de Desarrollo**
 
 JoaquinCamino12 - Camino Alonso Joaquin Nicolas - [joaquincamino09@gmail.com](mailto:joaquincamino09@gmail.com) [Backend] [Scrum Master]
 
@@ -23,7 +23,8 @@ AntonellaAc - Acosta Gómez Antonella - [antonellacosta_93@hotmail.com](mailto:a
 
 sinistri - Balestri Sebastian - [balestri@gmail.com](mailto:balestri@gmail.com) [Frontend]
 
-Tabla de Contenido
+# # ****Indice****
+
 Introducción 1.1 Propósito 1.2 Ambito del Sistema 1.3 Definiciones, Acrónimos y Abreviaturas 1.4 Referencias 1.5 Visión General
 
 Descripción General 2.1 Perspectiva del Producto 2.2 Funciones del Producto 2.3 Características de los Usuarios 2.4 Restricciones 2.5 Suposiciones y Dependencias 2.6 Requisitos Futuros
