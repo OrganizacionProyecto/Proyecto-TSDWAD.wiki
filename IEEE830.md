@@ -90,10 +90,31 @@ Además, se enfatiza en la importancia de la seguridad de los datos, tanto para 
 En resumen, el proyecto tiene como objetivo principal proporcionar una solución integral y segura para la venta de productos naturales en línea, priorizando la experiencia del usuario y la protección de la información.
 
 **1.2 Ambito del Sistema**.
-El nombre del proyecto es "Aymara" y abarca todo el desarrollo de la página web de comercio electrónico, desde su diseño y programación hasta la implementación y puesta en marcha. Los usuarios podrán registrarse en la plataforma, explorar el catálogo de productos, realizar compras agregando productos al carrito y marcando productos como favoritos para futuras compras. El sistema también permitirá a los administradores gestionar el catálogo de productos y los pedidos de los clientes. No es una plataforma de intercambio de bienes, servicios y productos, y tampoco es una plataforma para la oferta de usuarios, ni subastas. La pagina web representará beneficios para su administrador en cuanto a la venta que realice y para el usuario el beneficio estará en la facilitación del producto con todas las comodidades que el comprar online conlleva. Se espera primordialmente lograr conectar en este primer sprint el backend con el frontend, enlazados conjuntamente con la base de datos, y llevarlos a su funcionalidad.
+El proyecto "Aymara" constituye el desarrollo integral de una plataforma de comercio electrónico, abarcando desde su concepción y diseño hasta su implementación y puesta en funcionamiento. Utilizando tecnologías avanzadas como Angular para el frontend y Python con Django para el backend, se pretende crear una experiencia de usuario fluida y robusta.
+
+La plataforma permitirá a los usuarios registrarse y acceder a una amplia variedad de productos a través de una interfaz intuitiva y dinámica, desarrollada con Angular. Los usuarios podrán explorar el catálogo de productos, realizar compras añadiendo artículos al carrito y guardar productos como favoritos para futuras compras.
+
+Por otro lado, el sistema proporcionará a los administradores herramientas poderosas para gestionar el catálogo de productos y supervisar los pedidos de los clientes. La implementación de Django como framework de backend permitirá una gestión eficiente de la lógica de negocio y la interacción con la base de datos.
+
+Es importante destacar que el enfoque del proyecto no se limita a ser una simple plataforma de comercio electrónico, sino que busca proporcionar una solución completa y sofisticada para las necesidades tanto de los usuarios como de los administradores. La página web estará diseñada para maximizar la experiencia del usuario, ofreciendo beneficios como la comodidad y seguridad de las compras en línea.
+
+En resumen, el proyecto "Aymara" tiene como objetivo principal crear una plataforma de comercio electrónico de alta calidad, utilizando tecnologías como Angular, Python y Django, para ofrecer una experiencia de usuario excepcional y proporcionar herramientas efectivas de gestión para los administradores.
 
 **1.3 Definiciones, Acrónimos y Abreviaturas**
-()
+
+API: Interfaz de Programación de Aplicaciones.
+Backend: Parte de la aplicación que se encarga del procesamiento de datos y la lógica del negocio, no visible para el usuario final.
+Base de Datos: Conjunto organizado de datos almacenados electrónicamente.
+Django: Framework de desarrollo web en Python que facilita la creación rápida y segura de aplicaciones web.
+Frontend: Parte de la aplicación visible y accesible para el usuario final.
+HTML: Lenguaje de marcado utilizado para la creación y estructuración de páginas web.
+JavaScript: Lenguaje de programación utilizado para agregar interactividad y dinamismo a las páginas web.
+Python: Lenguaje de programación de alto nivel ampliamente utilizado en el desarrollo de aplicaciones web y otras aplicaciones.
+Sprint: Período de tiempo fijo en el desarrollo ágil de software durante el cual se lleva a cabo una cantidad definida de trabajo.
+SQL: Lenguaje de consulta estructurado utilizado para interactuar con bases de datos relacionales.
+UX/UI: Experiencia de Usuario (UX) y Diseño de Interfaz de Usuario (UI), respectivamente. Se refieren a la forma en que los usuarios interactúan con la interfaz de la aplicación.
+Angular: Framework de desarrollo de aplicaciones web desarrollado y mantenido por Google, utilizado para construir aplicaciones del lado del cliente.
+Estas definiciones, acrónimos y abreviaturas se utilizarán a lo largo del documento para garantizar una comprensión clara y consistente de los términos técnicos y herramientas utilizadas en el proyecto "Aymara".
 
 **1.4 Referencias**
 ()
