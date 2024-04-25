@@ -103,17 +103,29 @@ En resumen, el proyecto "Aymara" tiene como objetivo principal crear una platafo
 **1.3 Definiciones, Acrónimos y Abreviaturas**
 
 API: Interfaz de Programación de Aplicaciones.
+
 Backend: Parte de la aplicación que se encarga del procesamiento de datos y la lógica del negocio, no visible para el usuario final.
+
 Base de Datos: Conjunto organizado de datos almacenados electrónicamente.
+
 Django: Framework de desarrollo web en Python que facilita la creación rápida y segura de aplicaciones web.
+
 Frontend: Parte de la aplicación visible y accesible para el usuario final.
+
 HTML: Lenguaje de marcado utilizado para la creación y estructuración de páginas web.
+
 JavaScript: Lenguaje de programación utilizado para agregar interactividad y dinamismo a las páginas web.
+
 Python: Lenguaje de programación de alto nivel ampliamente utilizado en el desarrollo de aplicaciones web y otras aplicaciones.
+
 Sprint: Período de tiempo fijo en el desarrollo ágil de software durante el cual se lleva a cabo una cantidad definida de trabajo.
+
 SQL: Lenguaje de consulta estructurado utilizado para interactuar con bases de datos relacionales.
+
 UX/UI: Experiencia de Usuario (UX) y Diseño de Interfaz de Usuario (UI), respectivamente. Se refieren a la forma en que los usuarios interactúan con la interfaz de la aplicación.
+
 Angular: Framework de desarrollo de aplicaciones web desarrollado y mantenido por Google, utilizado para construir aplicaciones del lado del cliente.
+
 Estas definiciones, acrónimos y abreviaturas se utilizarán a lo largo del documento para garantizar una comprensión clara y consistente de los términos técnicos y herramientas utilizadas en el proyecto "Aymara".
 
 **1.4 Referencias**
