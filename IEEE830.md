@@ -129,7 +129,17 @@ Angular: Framework de desarrollo de aplicaciones web desarrollado y mantenido po
 Estas definiciones, acrónimos y abreviaturas se utilizarán a lo largo del documento para garantizar una comprensión clara y consistente de los términos técnicos y herramientas utilizadas en el proyecto "Aymara".
 
 **1.4 Referencias**
-()
+IEEE Computer Society. (1998). IEEE Recommended Practice for Software Requirements Specifications. IEEE Std 830-1998.
+
+W3C. (2024). Angular. Recuperado de https://angular.io/
+
+Django Software Foundation. (2024). Django. Recuperado de https://www.djangoproject.com/
+
+Mozilla Developer Network. (2024). JavaScript. Recuperado de https://developer.mozilla.org/es/docs/Web/JavaScript
+
+Python Software Foundation. (2024). Python. Recuperado de https://www.python.org/
+
+W3C. (2024). HTML. Recuperado de https://www.w3.org/html/
 
 **1.5 Visión General**
 ()
