@@ -142,12 +142,14 @@ Python Software Foundation. (2024). Python. Recuperado de https://www.python.org
 W3C. (2024). HTML. Recuperado de https://www.w3.org/html/
 
 **1.5 Visión General**
-()
+
+El proyecto "Aymara" busca desarrollar una plataforma de comercio electrónico intuitiva y segura para la venta de productos naturales. Utilizando tecnologías modernas como Angular y Django, se proporcionará una experiencia de usuario óptima tanto para clientes como para administradores. La plataforma permitirá a los usuarios realizar compras, mientras que los administradores podrán gestionar el catálogo de productos y supervisar pedidos. Se priorizará la seguridad y se seguirá una metodología ágil para adaptarse a los cambios del proyecto.
 
 **2. Descripción General**
 
 2.1 Perspectiva d2.1el Producto
-La página web "Aymara" será un sitio de comercio electrónico independiente que permitirá a los usuarios explorar y comprar una variedad de productos naturales, como alimentos orgánicos, suplementos dietéticos y productos de cuidado personal. El sistema está compuesto por varias clases que interactúan para ofrecer esta funcionalidad y, luego de la unión del barckend con el frontend, será independiente de cualquier otro proyecto.
+
+La página web "Aymara" se erigirá como un sitio de comercio electrónico autónomo, brindando a los usuarios la posibilidad de explorar y adquirir una amplia gama de productos naturales, que incluyen alimentos orgánicos, suplementos dietéticos y artículos de cuidado personal. El sistema se estructura mediante una serie de clases interconectadas que colaboran para ofrecer estas funcionalidades de manera cohesiva. Una vez que se haya completado la integración exitosa del backend con el frontend, "Aymara" operará de forma independiente, sin depender de ningún otro proyecto.
 
 2.2 Funciones del Producto
 Las funciones clave del producto para este primer sprint incluirán un bosquejo de como los usuarios y administradores interactuarían con en el entorno para adquirir sus productos. A continuación, se presenta una descripción de las clases que forman parte del sistema:
@@ -205,7 +207,13 @@ RNF3: El sitio web debe soportar un número de 10 transacciones por segundo.
 RNF4: Los datos de los usuarios deben almacenarse de forma segura utilizando cifrado.
 RNF5: Se debe implementar una política de seguridad para proteger la información del cliente.
 3.4 Restricciones de Diseño
-N/A
+algunas posibles restricciones de diseño que podrían surgir en el futuro para el proyecto "Aymara":
+
+Compatibilidad con dispositivos: A medida que evolucionan las tecnologías y los dispositivos, podría ser necesario garantizar la compatibilidad de la página web "Aymara" con una amplia variedad de dispositivos y navegadores, como teléfonos móviles, tabletas y diferentes versiones de navegadores web.
+Accesibilidad: Se podría requerir cumplir con estándares de accesibilidad web para garantizar que la página web sea fácilmente utilizada por personas con discapacidades, como personas con problemas de visión que utilicen lectores de pantalla.
+Seguridad de datos: A medida que aumenta la sensibilidad de los datos personales y financieros de los usuarios, podría ser necesario implementar medidas adicionales de seguridad para proteger la información confidencial contra posibles ataques cibernéticos y violaciones de seguridad.
+Escalabilidad: Si el tráfico y la demanda de la página web "Aymara" aumentan significativamente en el futuro, podría ser necesario diseñar el sistema de manera que pueda escalar fácilmente para manejar una mayor carga de usuarios y transacciones sin comprometer el rendimiento.
+Internacionalización y localización: Si se prevé expandir el alcance del negocio a nivel internacional, se podría requerir diseñar la página web "Aymara" de manera que sea fácilmente adaptable a diferentes idiomas, monedas y preferencias culturales de los usuarios en diferentes regiones del mundo.
 
 3.5 Atributos del Sistema
 Estan habilitado al ingreso y navegacion en la pagina web a cualquier usuario aun sin estar registrado. Se prevé un mecanismo identificatorio basado en el cotejo de datos como usuario, correo elecronico y contraseña, creando un "login". Estan habilitados a realizar compras aquellos usuarios registrados en la base de datos con correo electronico y contraseña que tengan habilitado un medio de pago. Estan habiliados para la modificacion y gestion de productos, tanto para agregar, eliminar o modificar, los administradores. Estan habilitados al ingreso como administrador el usuario que posea nombre identificador "admin" y contraseña "123456".
