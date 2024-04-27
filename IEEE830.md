@@ -30,7 +30,7 @@ Fecha: 16/04/2024
 
 1.1 Propósito 
 
-1.2 Ambito del Sistema
+1.2 Ámbito del Sistema
 
 1.3 Definiciones, Acrónimos y Abreviaturas
 
@@ -89,7 +89,7 @@ Además, se enfatiza en la importancia de la seguridad de los datos, tanto para 
 
 En resumen, el proyecto tiene como objetivo principal proporcionar una solución integral y segura para la venta de productos naturales en línea, priorizando la experiencia del usuario y la protección de la información.
 
-**1.2 Ambito del Sistema**.
+**1.2 Ámbito del Sistema**.
 El proyecto "Aymara" constituye el desarrollo integral de una plataforma de comercio electrónico, abarcando desde su concepción y diseño hasta su implementación y puesta en funcionamiento. Utilizando tecnologías avanzadas como Angular para el frontend y Python con Django para el backend, se pretende crear una experiencia de usuario fluida y robusta.
 
 La plataforma permitirá a los usuarios registrarse y acceder a una amplia variedad de productos a través de una interfaz intuitiva y dinámica, desarrollada con Angular. Los usuarios podrán explorar el catálogo de productos, realizar compras añadiendo artículos al carrito y guardar productos como favoritos para futuras compras.
@@ -147,7 +147,7 @@ El proyecto "Aymara" busca desarrollar una plataforma de comercio electrónico i
 
 **2. Descripción General**
 
-2.1 Perspectiva d2.1el Producto
+2.1 Perspectiva del Producto
 
 La página web "Aymara" se erigirá como un sitio de comercio electrónico autónomo, brindando a los usuarios la posibilidad de explorar y adquirir una amplia gama de productos naturales, que incluyen alimentos orgánicos, suplementos dietéticos y artículos de cuidado personal. El sistema se estructura mediante una serie de clases interconectadas que colaboran para ofrecer estas funcionalidades de manera cohesiva. Una vez que se haya completado la integración exitosa del backend con el frontend, "Aymara" operará de forma independiente, sin depender de ningún otro proyecto.
 
@@ -157,11 +157,11 @@ Las funciones clave del producto para este primer sprint incluirán un bosquejo 
 Clases del Sistema
 
 Clase Main: Esta clase sirve como punto de entrada del programa y controla el flujo principal de la aplicación. Permite el ingreso con usuario y contraseña.
-Clase Producto: Representa los productos que se venden en la tienda, con atributos como nombre, descripción, precio, imagenes, stock y categoría.
+Clase Producto: Representa los productos que se venden en la tienda, con atributos como nombre, descripción, precio, imágenes, stock y categoría.
 Clase Categoría: Define las categorías a las que pertenecen los productos, lo que ayuda en la organización y búsqueda de productos. Contiene atributos como id y nombre.
 Clase Usuario: ()
 Clase Administrador: ()
-Clase Cliente: Gestiona la información de los clientes registrados en el sitio, incluyendo datos como nombre, apellido, dirección de correo electrónico, dni, domicilio y contraseña.
+Clase Cliente: Gestiona la información de los clientes registrados en el sitio, incluyendo datos como nombre, apellido, dirección de correo electrónico, DNI, domicilio y contraseña.
 Clase Pedido: Administra los pedidos realizados por los clientes considerando su id, id_usuario y estado, incluyendo información de envío y detalles de los productos pedidos.
 Clase Conexión: Esta clase se encarga de la comunicación con la base de datos, permitiendo el almacenamiento y recuperación de datos. Para este primer sprint se enlazaría con datos del host, usuario y contraseña, dejando abierta la inclusión a futuro de productos, clientes y pedidos.
 Estas clases forman parte de la estructura central del sistema y son esenciales para el funcionamiento de la página web "Aymara".
@@ -170,12 +170,13 @@ Estas clases forman parte de la estructura central del sistema y son esenciales 
 Para la utilidad del proyecto solo puede ser accedido ser personas capaces, mayores de edad, que posean domicilio y seleccionen un medio de pago, en el caso de ser usuario. Así, los usuarios de "Aymara" se dividen en dos categorías:
 
 Clientes: Los clientes son usuarios registrados que pueden comprar productos. Deben poseer un mínimo de conocimiento de entorno web.
-Administradores: Los administradores pueden gestionar el catálogo de productos y los pedidos. Deben poseer conocimiento, control y manejo de herramientas informaticas.
+Administradores: Los administradores pueden gestionar el catálogo de productos y los pedidos. Deben poseer conocimiento, control y manejo de herramientas informáticas.
+
 2.4 Restricciones
-El sitio web "Aymara" deberá cumplir con las regulaciones locales de comercio electrónico y garantizar la seguridad de los datos de los usuarios. Políticas de la empresa. Aymará_inc hace reserva de los derechos de propiedad intelectual. Limitaciones del hardware. Ninguno. Interfaces con otras aplicaciones. Requiere la instalacion previa de un explorador de internet: edge; chrome; firefox; brave; etc. Lenguaje(s) de programacion. Python; HTML; CSS. Protocolos de comunicación. ___ Requisitos de habilidad. ___ Dificultad de la aplicacion. Minima. Consideraciones acerca de la seguridad. ___
+El sitio web "Aymara" deberá cumplir con las regulaciones locales de comercio electrónico y garantizar la seguridad de los datos de los usuarios. Políticas de la empresa. Aymará_inc hace reserva de los derechos de propiedad intelectual. Limitaciones del hardware. Ninguno. Interfaces con otras aplicaciones. Requiere la instalación previa de un explorador de internet: edge; chrome; firefox; brave; etc. Lenguaje(s) de programación. Python; HTML; CSS. Protocolos de comunicación. ___ Requisitos de habilidad. ___ Dificultad de la aplicación. Mínima. Consideraciones acerca de la seguridad. ___
 
 2.5 Suposiciones y Dependencias
-El producto final solo guarda relación de dependencia, para su acceso, con un programa de acceso a internet. No depende de ningun otro software ni con ningun sistema operativo ya que es un aplicativo que tendrá su alojamiento en un servidor, por lo que la modificación, instalación o eliminación de cualquier programa no tendrá efectos sobre el proyecto. Se salva el detalle que el unico requisito será poseer una dispositivo con un explorador con acceso a internet.
+El producto final solo guarda relación de dependencia, para su acceso, con un programa de acceso a internet. No depende de ningún otro software ni con ningún sistema operativo ya que es un aplicativo que tendrá su alojamiento en un servidor, por lo que la modificación, instalación o eliminación de cualquier programa no tendrá efectos sobre el proyecto. Se salva el detalle que el único requisito será poseer una dispositivo con un explorador con acceso a internet.
 
 2.6 Requisitos Futuros
 No se prevé el compromiso de requisitos futuros.
@@ -183,7 +184,7 @@ No se prevé el compromiso de requisitos futuros.
 **3. Requisitos Específicos**
 
 3.1 Interfaces Externas
-1 . Dispositivo electronico (PC, notebook, smartphone) 2 . Conexión a internet
+1 . Dispositivo electrónico (PC, notebook, smartphone) 2 . Conexión a internet
 
 3.2 Funcionales
 3.2.1 Registro de Usuarios
@@ -216,7 +217,7 @@ Escalabilidad: Si el tráfico y la demanda de la página web "Aymara" aumentan s
 Internacionalización y localización: Si se prevé expandir el alcance del negocio a nivel internacional, se podría requerir diseñar la página web "Aymara" de manera que sea fácilmente adaptable a diferentes idiomas, monedas y preferencias culturales de los usuarios en diferentes regiones del mundo.
 
 3.5 Atributos del Sistema
-Estan habilitado al ingreso y navegacion en la pagina web a cualquier usuario aun sin estar registrado. Se prevé un mecanismo identificatorio basado en el cotejo de datos como usuario, correo elecronico y contraseña, creando un "login". Estan habilitados a realizar compras aquellos usuarios registrados en la base de datos con correo electronico y contraseña que tengan habilitado un medio de pago. Estan habiliados para la modificacion y gestion de productos, tanto para agregar, eliminar o modificar, los administradores. Estan habilitados al ingreso como administrador el usuario que posea nombre identificador "admin" y contraseña "123456".
+Están habilitado al ingreso y navegación en la pagina web a cualquier usuario aun sin estar registrado. Se prevé un mecanismo identificatorio basado en el cotejo de datos como usuario, correo electrónico y contraseña, creando un "login". Están habilitados a realizar compras aquellos usuarios registrados en la base de datos con correo electrónico y contraseña que tengan habilitado un medio de pago. Están habilitados para la modificación y gestión de productos, tanto para agregar, eliminar o modificar, los administradores. Están habilitados al ingreso como administrador el usuario que posea nombre identificador "admin" y contraseña "123456".
 
 3.6 Otros Requisitos
 N/A
