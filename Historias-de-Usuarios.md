@@ -1,3 +1,4 @@
 [Historias de Usuarios (sheets)](https://docs.google.com/spreadsheets/d/1VWJ661D8ZjMc0wmWxP_1XWU_JmeEDqzX/edit?usp=sharing&ouid=117931321414752030809&rtpof=true&sd=true)
 
 ![Historia de usuarios](https://github.com/OrganizacionProyecto/Proyecto-TSDWAD/assets/106196739/5f50a663-9730-4ab7-ad4e-0caee8c24840)
+![historias de usuarios 2](https://github.com/OrganizacionProyecto/Proyecto-TSDWAD/assets/131296209/1d03e23a-40bc-40f1-bc55-9a0084ad2ab0)
