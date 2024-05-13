@@ -1,3 +1,4 @@
+### Docs del Documento IEEE830: https://docs.google.com/document/d/1kHQ_PBrRYaS_LdkpNYdFEaq9isC0PP3w7N-Yqvatr5c/edit?usp=sharing
 ## Documento de Especificación de Requisitos de Software
 ##  Proyecto "Aymara" Versión 1.0.0
 Fecha: 16/04/2024
