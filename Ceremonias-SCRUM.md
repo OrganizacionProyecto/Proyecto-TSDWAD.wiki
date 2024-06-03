@@ -260,22 +260,25 @@
             <li>Identificación de cualquier impedimento o desafío que haya surgido y búsqueda de soluciones.</li>
             <li>Discusión sobre cómo se está avanzando en relación con el plan original del Sprint 2</li>
          </ul>
-<li><h3>Reuniones:</h3>
-         <ul>
-            <li>23/05: Modificación de base de datos e implementación de customuser</li>    
-            <li>24/05: Testeo de login, logout, signup en la api, también de las demás tablas.</li>
-            <li>25/05: Solución de bugs varios.</li>
-            <li>26/05: Fusion de ramas a Develop, se agregaron permissions.py e intentos de carrito.</li>
-            <li>29/05: Se modifico que el signup tenga además de mail, usuario y contraseña, campos para nombre y apellido.</li>
-            <li>31/05: Implementacion de una lógica básica en carrito, creación de token e implementación en sus debidas tablas.</li>
-            <li>01/06: Solución de error de permiso en signup.</li>
+<li><h2>Reuniones:</h2>
+<li><h3>Backend:</h3>
+            <li>23/05: Modificación de base de datos e implementación de customuser. Participantes: Nicolas Martin, Damian Figueroa, Maria Coronel, Joaquin Camino.</li>    
+            <li>24/05: Testeo de login, logout, signup en la api, también de las demás tablas. Participantes: Nicolas Martin, Damian Figueroa, Maria Coronel, Joaquin Camino.</li>
+            <li>25/05: Solución de bugs varios. Participantes: Participantes: Nicolas Martin, Damian Figueroa, Maria Coronel, Joaquin Camino.</li>
+            <li>26/05: Fusion de ramas a Develop, se agregaron permissions.py e intentos de carrito. Participantes: Nicolas Martin, Damian Figueroa, Maria Coronel, Joaquin Camino.</li>
+            <li>29/05: Se modifico que el signup tenga además de mail, usuario y contraseña, campos para nombre y apellido. Participantes: Nicolas Martin, Damian Figueroa, Maria Coronel, Joaquin Camino.</li>
+            <li>31/05: Implementacion de una lógica básica en carrito, creación de token e implementación en sus debidas tablas. Participantes: Nicolas Martin, Damian Figueroa, Maria Coronel, Joaquin Camino.</li>
+            <li>01/06: Solución de error de permiso en signup. Participantes: Nicolas Martin, Damian Figueroa, Maria Coronel, Joaquin Camino.</li>
 
+<li><h3>Frontend:</h3>
+            <li>22/05: Coordinación de carrito. Participantes: Antonella Acosta, Cecilia Cogot. </li>    
+            <li>30/05: Verificación y explicación de funcionamiento de la Api. Participantes: Antonella Acosta, Cecilia Cogot, Walter Camino, Damian Figueroa.</li>
+            <li>01/06: Carrito, productos, base de datos. Intento de conexión con la base de datos de Login y Registro. Participantes: Antonella Acosta, Cecilia Cogot, Walter Camino, Ignacio Bonzon.</li>
+  </ul>
 
-
-         </ul>
   <li><h2>Weekly Meeting</h2></li>
   <ul>
-     <li><h3>Objetivo:</h3>
+     <li><h>Objetivo:</h3>
      Realizar una revisión semanal del progreso del Sprint 2.</li>
      <li><h3>Frecuencia:</h3> 
      Se lleva a cabo una vez por semana durante todo el Sprint 2.</li>
@@ -296,9 +299,9 @@
             <li>31/05: Ayuda con errores.</li>
             <li>01/06: Pruebas con postman y tokens.</li>
             <li>03/06: Entrega sprint 2.</li>
-
-     </li>
   </ul> 
+  </ul>
+
   <li><h2>Review (Revisión del Sprint)</h2></li>
   <ul>
      <li><h3>Objetivo:</h3>
@@ -307,17 +310,15 @@
      Al final de la semana del Sprint 2.</li>
      <li><h3>Participantes:</h3> 
      Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
-     <li><h3>Agenda:</h3>
+<li><h3>Reunion:</h3>
          <ul>
-            <li>Demostrar y revisar que todos los participantes aportaron a la confección del sprint 0.</li>    
-            <li>Mostrar el contenido de la wiki.</li>
-            <li>Revisar el kanban.</li>
-            <li>Revisar que el contenido y la distribución previa de la tienda se adecue al nuevo desarrollo de e-commerce/carrito de compras y los requerimiento necesarios queden debidamente estipulados.</li>
-            <li>Obtener comentarios de los participantes sobre el trabajo realizado.</li> 
-         </ul>
+            <li>03/06: Se ve el funcionamiento de la conexión de backend con frontend, se revisa la documentación y se realiza el release. Participantes: Equipo completo.</li>    
+     </li>
      </li>
   </ul> 
-  <li><h2>Retrospective (Retrospectiva del Sprint)</h2></li>
+  </ul>
+
+<li><h2>Retrospective (Retrospectiva del Sprint)</h2></li>
   <ul>
      <li><h3>Objetivo:</h3>
      Reflexionar sobre el Sprint 2 y buscar mejoras en el proceso.</li>
@@ -328,10 +329,10 @@
      <li><h3>Agenda:</h3>
          <ul>
             <li></li>    
-            <li></li>
-            <li></li>
-            <li></li> 
+
          </ul>
+<li><h3>Reunion:</h3>
+         <ul>
      </li>
   </ul> 
 </ul>
