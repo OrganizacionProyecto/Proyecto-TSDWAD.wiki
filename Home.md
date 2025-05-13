@@ -34,7 +34,6 @@
            <th>Backend</th>
            <th>Developer</th>   
        </tr>
-
        <tr>
            <th>Walter Daniel</th>
            <th>Camino</th>
@@ -59,6 +58,5 @@
            <th>Frontend</th>
            <th>Developer</th>   
        </tr>
-
 </table>
 <br>
