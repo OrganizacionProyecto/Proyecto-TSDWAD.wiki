@@ -34,14 +34,7 @@
            <th>Backend</th>
            <th>Developer</th>   
        </tr>
-       <tr>
-           <th>María</th>
-           <th>Coronel</th>
-           <th>19021976maria</th>
-           <th><a href="mailto:coronelsuarezmaria@gmail.com">coronelsuarezmaria@gmail.com</a></th>
-           <th>Backend</th>
-           <th>Developer</th>   
-       </tr>
+
        <tr>
            <th>Walter Daniel</th>
            <th>Camino</th>
@@ -66,21 +59,6 @@
            <th>Frontend</th>
            <th>Developer</th>   
        </tr>
-       <tr>
-           <th>Antonella</th>
-           <th>Acosta Gómez</th>
-           <th>AntonellaAc</th>
-           <th><a href="mailto:antonellacosta_93@hotmail.com">antonellacosta_93@hotmail.com</a></th>
-           <th>Frontend</th>
-           <th>Developer</th>   
-       </tr>
-        <tr>
-           <th>Sebastian</th>
-           <th>Balestri</th>
-           <th>sinistri</th>
-           <th><a href="mailto:balestri@gmail.com">balestri@gmail.com</a></th>
-           <th>Frontend</th>
-           <th>Developer</th>   
-       </tr>
+
 </table>
 <br>
