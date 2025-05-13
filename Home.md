@@ -29,7 +29,7 @@
        <tr>
            <th>Damián Nicolás</th>
            <th>Figueroa</th>
-           <th>Nico2384</th>
+           <th>Nico2384/conichan</th>
            <th><a href="mailto:damiannicolasfigueroa2024@gmail.com">damiannicolasfigueroa2024@gmail.com</a></th>
            <th>Backend</th>
            <th>Developer</th>   
@@ -53,7 +53,7 @@
         <tr>
            <th>Gabriel Ignacio</th>
            <th>Bonzon</th>
-           <th>xNachooox2442</th>
+           <th>xNachooox2442/Nacho-Bonzon2442</th>
            <th><a href="mailto:nachobonzon1@gmail.com">nachobonzon1@gmail.com</a></th>
            <th>Frontend</th>
            <th>Developer</th>   
